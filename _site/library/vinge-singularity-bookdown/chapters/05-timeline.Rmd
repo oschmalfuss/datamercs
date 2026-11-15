@@ -1,0 +1,19 @@
+# Timeline {-}
+
+| Year | Event |
+|------|-------|
+| 1958 | Stanislaw Ulam reports John von Neumann’s remark about accelerating progress approaching an “essential singularity” in human affairs. |
+| 1965 | I. J. Good publishes “Speculations Concerning the First Ultraintelligent Machine,” describing an intelligence explosion. |
+| 1966 | Vinge publishes “Bookworm, Run!” (*Analog*), an early story involving intelligence amplification. |
+| 1981 | Vinge publishes “True Names,” one of the first detailed fictional treatments of what would later be called cyberspace. |
+| 1983 | Vinge’s “First Word” column in *Omni* uses the term “singularity” in connection with the creation of intelligences greater than our own. |
+| 1993 (March) | Vinge presents “The Coming Technological Singularity” at the VISION-21 Symposium (NASA Lewis / Ohio Aerospace Institute). |
+| 1993 (Winter) | A slightly revised version appears in *Whole Earth Review*. |
+| 2005 | Ray Kurzweil publishes *The Singularity Is Near*, popularizing a quantitative, trend-based version of the idea and dating the singularity around 2045. |
+| 2007 | Eliezer Yudkowsky’s “Three Major Singularity Schools” explicitly places Vinge in the “Event Horizon” school. |
+| 2010 | David Chalmers publishes “The Singularity: A Philosophical Analysis.” |
+| 2014 | Nick Bostrom publishes *Superintelligence*. |
+| 2022–2026 | Rapid progress in large language models and scaling makes certain cognitive capabilities widely available; debates about whether this constitutes progress toward Vinge’s singularity intensify. |
+| 2024 (20 March) | Vernor Vinge dies in La Jolla, California. |
+
+The timeline is selective and focuses on intellectual landmarks directly connected to the 1993 essay.

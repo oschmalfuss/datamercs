@@ -1,0 +1,14 @@
+book_filename: "vinge-singularity"
+delete_merged_file: true
+new_session: yes
+language:
+  ui:
+    chapter_name: ""
+rmd_files:
+  - index.Rmd
+  - chapters/01-essay.Rmd
+  - chapters/02-commentary.Rmd
+  - chapters/03-nachwort.Rmd
+  - chapters/04-further-reading.Rmd
+  - chapters/05-timeline.Rmd
+  - chapters/06-glossary.Rmd

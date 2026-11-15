@@ -1,0 +1,28 @@
+---
+title: "The Coming Technological Singularity: How to Survive in the Post-Human Era"
+subtitle: "Vernor Vinge (1993) — with foreword, commentary, and apparatus"
+author: "Vernor Vinge, with framing by OS DataServices / datamercs.net"
+date: "`r Sys.Date()`"
+site: bookdown::bookdown_site
+documentclass: book
+bibliography: [references.bib]
+link-citations: yes
+description: "Vernor Vinge's foundational 1993 essay on the Technological Singularity, republished with foreword, commentary, Nachwort, timeline, glossary, and further reading. Suitable for datamercs.net."
+---
+
+# Foreword {-}
+
+This volume presents Vernor Vinge’s 1993 essay “The Coming Technological Singularity: How to Survive in the Post-Human Era” in a form intended for careful reading. The original text is reproduced verbatim under the permission granted by the author.
+
+**Copyright and permission notice (must be preserved):**
+
+> (c) 1993 by Vernor Vinge  
+> (Verbatim copying/translation and distribution of this entire article is permitted in any medium, provided this notice is preserved.)
+
+This article was prepared for the VISION-21 Symposium sponsored by NASA Lewis Research Center and the Ohio Aerospace Institute, 30–31 March 1993. It is also retrievable from the NASA technical reports server as part of NASA CP-10129. A slightly changed version appeared in the Winter 1993 issue of *Whole Earth Review*.
+
+The essay has aged remarkably well as a 30-year prediction. Its core claim — that the creation of greater-than-human intelligence would mark a qualitative break beyond which familiar models of progress and prediction fail — remains one of the most influential and still-contested ideas in contemporary discussions of artificial intelligence, technological acceleration, and the future of human agency.
+
+The framing material that follows the essay (commentary, Nachwort, recommended reading, timeline, and glossary) is original to this edition and is offered to help situate the text for readers encountering it decades later. It does not form part of Vinge’s work.
+
+— OS DataServices / datamercs.net, 2026

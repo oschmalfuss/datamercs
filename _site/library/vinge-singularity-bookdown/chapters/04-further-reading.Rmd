@@ -1,0 +1,21 @@
+# Recommended Further Reading {-}
+
+## Primary sources and precursors cited by Vinge
+
+- Ulam, Stanislaw. “Tribute to John von Neumann.” *Bulletin of the American Mathematical Society* 64, no. 3, part 2 (1958): 1–49. (The conversation in which von Neumann is said to have used the term “singularity” in connection with accelerating technological progress.)
+- Good, I. J. “Speculations Concerning the First Ultraintelligent Machine.” *Advances in Computers* 6 (1965): 31–88. (The intelligence-explosion argument that Vinge quotes at length.)
+- Vinge, Vernor. “First Word.” *Omni*, January 1983. (Vinge’s earlier, shorter statement of the idea.)
+- Vinge, Vernor. “True Names” (1981) and “Bookworm, Run!” (1966). (Fiction that explores related themes of human–machine interfaces and amplified intelligence.)
+
+## Major subsequent works
+
+- Kurzweil, Ray. *The Singularity Is Near: When Humans Transcend Biology*. Viking, 2005. (And the 2024 sequel *The Singularity Is Nearer*.) The most widely read popularization; emphasizes exponential trends and offers specific dates.
+- Yudkowsky, Eliezer. “Three Major Singularity Schools” (2007). Distinguishes Accelerating Change, Event Horizon (Vinge), and Intelligence Explosion. Available on the author’s site and in various MIRI/LessWrong archives.
+- Bostrom, Nick. *Superintelligence: Paths, Dangers, Strategies*. Oxford University Press, 2014. The most systematic treatment of the strategic and existential risks that follow from the creation of greater-than-human intelligence.
+- Chalmers, David J. “The Singularity: A Philosophical Analysis.” *Journal of Consciousness Studies* 17, no. 9–10 (2010): 7–65. Academic reconstruction and assessment of the argument.
+- Eden, Amnon H., James H. Moor, Johnny H. Søraker, and Eric Steinhart, eds. *Singularity Hypotheses: A Scientific and Philosophical Assessment*. Springer, 2012. A collection of critical and supportive analyses.
+
+## Related fiction and further essays by Vinge
+
+- Vinge, Vernor. *A Fire Upon the Deep* (1992), *A Deepness in the Sky* (1999), *Rainbows End* (2006). Novels that explore post-Singularity or near-Singularity worlds, often by focusing on characters who remain outside or on the margins of the transition.
+- Later talks and essays by Vinge (available on the SDSU site and in various interviews) that revisit the 1993 argument without substantially altering its core claims.

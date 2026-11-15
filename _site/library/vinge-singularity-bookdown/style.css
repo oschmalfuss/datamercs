@@ -1,0 +1,13 @@
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+h1, h2, h3 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+.copyright-notice {
+  border-left: 3px solid #666;
+  padding-left: 1em;
+  font-size: 0.95em;
+  color: #333;
+}

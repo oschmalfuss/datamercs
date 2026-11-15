@@ -1,0 +1,16 @@
+# Commentary {.unnumbered}
+
+Vinge’s essay is striking for how little of its central argument has been rendered obsolete by the intervening decades. The prediction of a window (roughly 2005–2030) in which the technological means for superhuman intelligence would become available has not been met on the early side, yet the underlying dynamics he describes - hardware improvement, the possibility of recursive self-improvement, the difficulty of predicting beyond the event, and the competitive pressures that make avoidance unlikely - remain active subjects of research and debate.
+
+Four paths are outlined:
+
+1.  **Artificial intelligence** that is “awake” and superhuman.
+2.  **Networked systems** (with their human users) that collectively become superhuman.
+3.  **Intimate human–computer interfaces** that render individuals superhumanly capable.
+4.  **Biological enhancement** of human intellect.
+
+Of these, the first and second have received the most attention in the years since. The rapid progress in large language models (LLMs) and scaling laws since 2022 has made the first path feel more concrete, while the second path echoes ongoing discussions of collective intelligence, tool-using agents, and the possibility of emergent capabilities in large-scale systems.
+
+Vinge is careful not to claim certainty. He notes that the software problem may prove harder than hardware trends suggest, and that confinement or control strategies face severe difficulties once the intelligence in question exceeds human levels. These points anticipate much of the later AI-safety literature.
+
+The essay also registers a literary and cultural symptom: hard science-fiction writers encountering an “opaque wall” across the future. That observation has only grown more relevant as real technological change has accelerated while remaining difficult to narrate in conventional terms.

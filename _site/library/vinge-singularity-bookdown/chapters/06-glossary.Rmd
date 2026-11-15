@@ -1,0 +1,22 @@
+# Glossary {-}
+
+**Singularity (Technological Singularity)**  
+In Vinge’s usage, the point at which the creation of greater-than-human intelligence produces a qualitative break in the character of progress. Beyond that point, ordinary human models and predictions are expected to fail. The term is borrowed from mathematics and physics (a point at which a quantity becomes undefined or infinite) but is used here for a historical and cognitive transition.
+
+**Intelligence explosion**  
+The positive-feedback process described by I. J. Good (and quoted by Vinge): a machine capable of designing better machines can improve its own successors, producing rapid, possibly discontinuous increases in capability. Distinct from, though related to, Vinge’s broader “event horizon” formulation.
+
+**Superhuman / greater-than-human intelligence**  
+Intelligence that surpasses the best human performance across a wide range of cognitive tasks, including the design of further intelligent systems. Vinge treats this as the essential feature of the Singularity, rather than mere acceleration of ordinary technological progress.
+
+**Intelligence Amplification (IA)**  
+Enhancement of human cognitive capability through intimate human–computer interfaces, tools, or biological means, as opposed to the creation of independent artificial intelligences. One of the four paths Vinge outlines.
+
+**Event horizon**  
+A term sometimes used (notably by Yudkowsky in classifying singularity schools) for Vinge’s version of the idea: once superhuman intelligence exists, the future becomes as opaque to us as the interior of a black hole is to an outside observer.
+
+**Post-human era**  
+The period after the Singularity, in which the dominant agents are no longer (unenhanced) humans. Vinge’s title poses the question of how, if at all, humans might survive into or through that transition.
+
+**Hardware / software distinction**  
+Vinge notes that hardware progress has been relatively steady and predictable, while the software required to produce human-equivalent or greater intelligence may prove much harder. This distinction remains central to later debates about timelines.
