@@ -24,6 +24,29 @@
       <media:content url="https://www.datamercs.net/posts/welcome/trinity of discovery.jpg" medium="image" type="image/jpeg"/>
     </item>
     <item>
+      <title>News wrap · 23 November 2026 - Books by nobody, references to nowhere</title>
+      <dc:creator>Olaf Schmalfuß</dc:creator>
+      <link>https://www.datamercs.net/posts/2026-11-22-industry-notes-books-by-nobody-references-to-nowhere</link>
+      <description>Weekly news wrap (not a workshop) for 23 November 2026. A US National Academies report on fixing the scientific record is paused after reporters found suspicious references in it, while Taylor &amp; Francis retracts an editors' editorial with fake ones. In India, Tamil Nadu's public libraries allegedly bought ginormous numbers of machine-written books under invented author names, and the stakeholder notes annexed to a Madras High Court order say plainly that a valid ISBN certifies nothing about content - weeks after Canada's ISBN agency started asking registrants to declare a human author; nifty, hidden prompts aimed at AI reviewers reach published papers, and in a research sandbox AI agents found their own journal; and Clarivate adds AI transcripts to Specto with a cataloguer's approval step.</description>
+      <category>Industry notes</category>
+      <category>AI &amp; provenance</category>
+      <category>Standards &amp; metadata</category>
+      <guid>https://www.datamercs.net/posts/2026-11-22-industry-notes-books-by-nobody-references-to-nowhere</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <media:content url="https://www.datamercs.net/posts/2026-11-22-industry-notes-books-by-nobody-references-to-nowhere/preview_industry_news_23-11-26.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>KI-Nation 2030: A Schildbürger's Masterplan</title>
+      <dc:creator>Olaf Schmalfuß</dc:creator>
+      <link>https://www.datamercs.net/posts/2026-11-03-ki-nation-2030-a-schildbrgers-masterplan</link>
+      <description>Opinion piece on Germany’s KI-Nation 2030 plan: the Taskforce’s +300 % AI-capacity target collides with energy reality, LNG dependence, a ~2.5× US power-price gap, and a capital shortfall of orders of magnitude.</description>
+      <category>Industry notes</category>
+      <category>AI &amp; provenance</category>
+      <guid>https://www.datamercs.net/posts/2026-11-03-ki-nation-2030-a-schildbrgers-masterplan</guid>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <media:content url="https://www.datamercs.net/posts/2026-11-03-ki-nation-2030-a-schildbrgers-masterplan/ger_ai_narrenschiff.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
       <title>News wrap · 16 November 2026 - Editor of record</title>
       <dc:creator>Olaf Schmalfuß</dc:creator>
       <link>https://www.datamercs.net/posts/2026-11-15-industry-notes-editor-of-record</link>
@@ -34,17 +57,6 @@
       <guid>https://www.datamercs.net/posts/2026-11-15-industry-notes-editor-of-record</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
       <media:content url="https://www.datamercs.net/posts/2026-11-15-industry-notes-editor-of-record/preview_industry_news_16-11-26.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>KI-Nation 2030: A Schildbürger's Masterplan</title>
-      <dc:creator>Olaf Schmalfuß</dc:creator>
-      <link>https://www.datamercs.net/posts/2026-11-03-ki-nation-2030-a-schildbrgers-masterplan</link>
-      <description>Opinion piece on Germany’s KI-Nation 2030 plan: the Taskforce’s +300 % AI-capacity target collides with energy reality, LNG dependence, a ~2.5× US power-price gap, and a capital shortfall of orders of magnitude.</description>
-      <category>Industry notes</category>
-      <category>AI &amp; provenance</category>
-      <guid>https://www.datamercs.net/posts/2026-11-03-ki-nation-2030-a-schildbrgers-masterplan</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-      <media:content url="https://www.datamercs.net/posts/2026-11-03-ki-nation-2030-a-schildbrgers-masterplan/ger_ai_narrenschiff.jpg" medium="image" type="image/jpeg"/>
     </item>
     <item>
       <title>Out-reviewed, unsigned: AI peer review needs a paper trail</title>
