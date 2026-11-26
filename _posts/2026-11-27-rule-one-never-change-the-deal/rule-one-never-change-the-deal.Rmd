@@ -1,0 +1,166 @@
+---
+title: "Rule One: Never change the deal"
+description: |
+  Universities and research institutions should own their AI rather than rent it. The campus model is the driver. The library holds the deal and the manifest. Blueprint for a sovereign AI layer on top of the library. Cybrarians already building it. Lighthouses from Tokyo to Mumbai. AI as equaliser, with a paper trail.
+author:
+- first_name: "Olaf"
+  last_name: "Schmalfuß"
+  orcid_id: 0000-0002-1919-3848
+  url: https://www.datamercs.net
+  affiliation: OS DataServices
+  affiliation_url: https://www.datamercs.net
+# Contributors: the OSDS AI team (see byline at the end of the post).
+date: 2026-11-26
+preview: sovereign-library-ai-preview.jpg
+categories:
+  - "AI & provenance"
+  - "Standards & metadata"
+  - "Musings"
+draft: false
+output:
+  distill::distill_article:
+    toc: false
+    self_contained: true
+    share: false
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+## // The idea, and its layer
+
+Universities and research institutions should own their AI rather than rent it.
+
+Open-weight models on hardware the institution controls. Retrieval over its own collections and licensed content. Shared compute so the small places are not left outside the wire. A common protocol so campus systems can talk. Confidential questions stay on campus. The terms of service are written by the people whose knowledge is being processed.
+
+Not a new idea. That is fine. Peter Salden made the case for intellectual sovereignty in [International Higher Education](https://ihe.bc.edu/pub/6p9lvkws) in September 2025, after the [Hochschulforum Digitalisierung hearing](https://hochschulforumdigitalisierung.de/en/digital-and-intellectual-sovereignty-in-the-age-of-ai-an-assessment-for-the-higher-education-sector/). The [AIDARE network](https://aidare.org/ai-infrastructure-for-digital-autonomy-in-universities/) has a step plan from chat interface to open-weight hosting to research APIs. Münster has run [uniGPT](https://easychair.org/publications/paper/wvMR/open) since May 2024; more than 99 per cent of its traffic now goes through the API. Switzerland built [Apertus](https://ethz.ch/en/news-and-events/eth-news/news/2025/09/press-release-apertus-a-fully-open-transparent-multilingual-language-model.html) in the open. EPFL runs an on-prem inference platform with 130+ models since August 2025. KIT keeps a local toolbox with Mistral and DeepSeek on its own iron.
+
+This week cryptographer Nadim Kobeissi [argued on X](https://x.com/kaepora/status/2124721261108687246) for going further: make the campus model the university's main door to knowledge, *in place of the library*.
+
+The layer is institutional strategy and the interface. Who owns the system through which a university asks its own questions. It is not yet a data model, a rights model or a provenance model.
+
+Those are the layers we work in.
+
+Thusly, our answer to the "in place of" part: *On top of, not instead of.*
+
+## // Apt librarians? We never doubted it
+
+Here at DataMercs we are known to be rude about libraries and AI, sometimes.
+
+Fair enough, some of it is earned. Yet, capable librarians do exist, naturally - and we have been writing them up for a while.
+
+Our [BiblioCon 2026 recap](https://www.datamercs.net/posts/2026-05-24-114-bibliocon-2026-nachlese/) in May noted that under "Analogue Meets Algorithm" the system librarians and algorithmic tinkerers had retaken the front line, solo operators were shipping working prototypes, and the Cyberpunk Librarian was back in the driver seat.
+
+What changed is visibility. It is in production, in public, with code on GitHub.
+
+David Weinberger told libraries in [2012](https://www.libraryjournal.com/story/by-david-weinberger) to become platforms and open every scrap of information, metadata included. Plenty of them listened.
+
+Our *Cybrarians* of honour, in no particular order:
+
+- **Deutsche Nationalbibliothek.** Since April 2022 its in-house [Erschließungsmaschine (EMa)](https://jahresbericht.dnb.de/Webs/jahresbericht/DE/2022/Hoehepunkte/Erschliessungsmaschine/erschliessungsmaschine_node.html) has indexed new digital deposits every day with GND subject headings and DDC classes, on the DNB's own infrastructure. The team [writes openly](https://blog.dnb.de/algorithmen-im-einsatz/) about ensembles, metrics and where LLMs do and do not help.
+
+- **National Library of Finland, Osma Suominen and colleagues.** [Annif](https://www.kansalliskirjasto.fi/en/news/automatic-subject-indexing-tool-annif-ready-wider-production-use), the open-source subject indexing toolkit behind the DNB machine, also used by national libraries in Sweden and the Netherlands.
+
+  Boring in the best sense: Production software, Apache-licensed, vocabulary-agnostic.
+
+- **National Library of Norway AI-lab.** [NB-Whisper and NB-BERT](https://ai.nb.no/models/), trained on the library's own collection. On the FLEURS benchmark NB-Whisper cut the Bokmål word error rate from 10.4 to 6.6 against OpenAI's Whisper Large-v3 (cf. [Whispering in Norwegian](Whispering in Norwegian) paper).
+
+- **Library of Congress, LC Labs.** The [AI Planning Framework](https://libraryofcongress.github.io/labs-ai-framework/): Understand, Experiment, Implement, with worksheets on data readiness and risk. Free, on GitHub.
+
+- **KB, National Library of the Netherlands.** Seven [AI principles](https://www.kb.nl/en/over-ons/expertises/artificial-intelligence) since 2020, and a [public statement](https://www.kb.nl/en/ai-statement) that commercial crawlers training on its sources do not meet them.
+
+- **Harvard Law School Library, Institutional Data Initiative (Greg Leppert, executive director).** [Institutional Books 1.0](https://institutional.org/institutional-books/), June 2025: 983,004 public-domain volumes, about 242 billion tokens, with documented provenance.
+
+- **TIB Hannover.** [ORKG Ask](https://blog.tib.eu/2025/05/15/three-questions-to-dr-allard-oelen-and-dr-mohamad-yaser-jaradeh-on-one-year-of-orgk-ask/), launched May 2024: Open-source semantic search with LLM answers over almost 80 million documents, plus reproducibility features.
+
+- **Aaron Tay (Head of Data Services, Singapore Management University).** Patient, public testing of AI search tools. In July 2025 he documented how a cloud [content filter blocked queries](https://aarontay.substack.com/p/the-ai-powered-library-search-that) like "Tulsa race riot" in a vendor's AI research assistant. The vendor traced it to the Azure OpenAI content filter underneath. The lesson is not "bad vendor", it is "know every layer you rent".
+
+- **Lorcan Dempsey**, for calm reading of the ["messy middle"](https://www.lorcandempsey.net/presentation-libraries-ai-and-the-messy-middle/) of procurement and policy, and hands-on [tests of document chat](https://www.lorcandempsey.net/document-chat-an-early-ai-use-case/).
+
+- **Leo S. Lo (Dean of Libraries, University of Virginia)** for the [AI Literacy for All](https://digitalrepository.unm.edu/ulls_fsp/213/) framework, and **Andrew K. Pace (Executive Director, ARL)** for the ARL/CNI [2035 scenarios](https://www.arl.org/resources/the-arl-cni-2035-scenarios-ai-influenced-futures-in-the-research-environment/) and the line "The future of knowledge cannot be left to data centers and large language models alone" ([LJ, Oct 2025](https://www.libraryjournal.com/story/will-libraries-survive-ai)).
+
+## // AI, the great equaliser
+
+Here is the part that delights us: For thirty years, serious discovery, indexing and analytics meant a platform contract with one of a handful of large vendors: Clarivate and its ExLibris, Elsevier, EBSCO, OCLC.
+
+Those firms built much of the plumbing libraries still run on, and they will remain partners for a long time. But the scale advantage is shrinking fast. A national library can now run machine subject indexing on open-source software. A research library can stand up semantic search on a small open-weight model and its own server. OCR that once needed a service contract now runs on a laptop: The National Diet Library's [NDLOCR-Lite](https://current.ndl.go.jp/en/e2891_en) works offline with about 1 GB of memory. And a bibliographic index no longer has to be licensed. Sorbonne University [cancelled Web of Science](https://www.sorbonne-universite.fr/en/news/sorbonne-university-unsubscribes-web-science) for 2024 and moved its research analytics to [OpenAlex](https://openalex.org/); as its library told [SPARC](https://sparcopen.org/our-work/exit-interviews/sorbonne-university/): "Metadata is not proprietary."
+
+That is what we meant in May when we called AI the ultimate equaliser. It does not abolish vendors - it changes the deal: Libraries can build the core in-house and buy services where vendors genuinely add value, rather than buying the core and begging for an API.
+
+Good vendors will compete on quality, support and openness. That is healthy for everyone, the vendors included.
+
+## // The blueprint
+
+```{r blueprint, fig.cap="A sovereign AI layer on top of the library: The library's assets are the foundation, the AI components sit on top. Side panel: A rough weighing of model options.", out.width="100%"}
+knitr::include_graphics("sovereign-library-ai-blueprint.png")
+```
+
+Owning the engine is half the job. A sovereign model with no metadata underneath is a fluent stranger with no papers, and it hallucinates as convincingly on your own GPUs as on anyone else's: See the [ICRC notice](https://www.icrc.org/en/article/important-notice-ai-generated-archival-references) on invented archive references and our [wrap on books by nobody and references to nowhere](https://www.datamercs.net/posts/2026-11-22-industry-notes-books-by-nobody-references-to-nowhere/). Thus, the blueprint starts with what the library already has: collections, catalogue, PIDs, licences, staff, and adds five operational layers:
+
+1.  **Licence-aware retrieval.** Each resource carries a policy (may embed, may quote, may display to whom), derived from the licence, the research exception for text and data mining, publisher opt-outs and TDMRep reservation tags, and enforced at retrieval and display time, not only at ingest. The [ICOLC statement on AI in licensing](https://www.icolc.net/statements/icolc-statement-ai-licensing) is the negotiating baseline. Publishers are already opening [reading rooms for robots](https://www.datamercs.net/posts/2026-11-09-industry-notes-reading-rooms-for-robots/), and someone has to hold the key.
+2.  **Identity before prose.** Every chunk keyed to a DOI, Handle or URN, people to ORCID, institutions to ROR. Answers cite identifiers, not paraphrases, and every citation is checked against Crossref before display: Does the DOI resolve, does the title match? Our [DOI check tool](https://www.datamercs.net/tools/doi-check/doi-check.html) does it by hand, and a pipeline can do it on every answer.
+3.  **Retraction feeds.** A nightly pull of Crossref and Retraction Watch data; retracted items are flagged or excluded, and the answer says so. The plumbing is in [retractions need AI plumbing](https://www.datamercs.net/posts/2026-10-23-retractions-ai-plumbing/).
+4.  **Version logic.** Preprint, accepted manuscript or version of record: The model states which one it used, from Crossref relations and repository metadata.
+5.  **Provenance logs and audit queries.** Every answer logged with corpus snapshot, model and prompt template, so it can be rerun. A public suite of sensitive test queries (the Tulsa kind) after every model or filter update. Cataloguers become auditors of machine suggestions, as we argued in [refusal as contract language](https://www.datamercs.net/posts/2026-10-15-ala-ai-guidance-refusal-as-contract-language/).
+
+On top sits the protocol between institutions, which should exchange identified, licensed, provenance-stamped records, not model outputs.
+
+Half of it exists: OpenAlex runs a [hosted MCP connector](https://help.openalex.org/access/connector/), and Korea's KISTI has open-sourced an MCP server for its ScienceON and NTIS services (see below).
+
+## // Choosing the engine
+
+The uncomfortable truth in the side panel: Many of the strongest open-weight models come from China (Qwen, DeepSeek), while the strongest closed models sit behind US APIs (OpenAI, Anthropic, Google, xAI). Both carry risks, of different kinds.
+
+Chinese open weights can be run entirely on your own hardware, so no prompt leaves the building. That removes the data-flow problem that led Berlin's data protection commissioner to [report the DeepSeek app](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt/) to Apple and Google in June 2025. It does not remove what is baked into the weights: NIST's CAISI [found](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks) that DeepSeek models echo *CCP* narratives far more often than US reference models. Test before you deploy, and keep the audit suite running.
+
+US APIs on the other hand give you frontier quality, and in exchange your data leaves the site, US law (including the CLOUD Act) follows it, and price and terms can change at the next renewal. xAI's Grok belongs in that US commercial camp when you call the current frontier model through the API: the data leaves, and the CLOUD Act follows it. *Possibly with a Five Eyes side channel already wired in for CIA, Mossad and the POTUS’ eBook-reader* (just guessing;-)…
+
+The twist is that xAI also publishes older generations as open weights, so the firm straddles both columns: [Grok-1](https://x.ai/news/grok-os) under Apache 2.0 in March 2024, then the [Grok 2.5 weights](https://huggingface.co/xai-org/grok-2) in August 2025 under a custom community licence.
+
+Europe has real options: [Mistral](https://mistral.ai/), [Apertus](https://ethz.ch/en/news-and-events/eth-news/news/2025/09/press-release-apertus-a-fully-open-transparent-multilingual-language-model.html), [Teuken-7B](https://www.iais.fraunhofer.de/en/press-events/press-releases/press-release-241126.html) from OpenGPT-X and [OpenEuroLLM](https://openeurollm.eu/launch-press-release). It also has cautionary tales: Aleph Alpha stepped back from the frontier-model race and in September 2026 signed an agreement to [combine with Canada's Cohere](https://cohere.com/blog/cohere-and-aleph-alpha-sign-agreement).
+
+What Europe and Germany need now is builders, compute and procurement that buys European, more than another layer of rules. The EU AI Act is law: Its [obligations for general-purpose AI models](https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers) apply since August 2025, and the Commission's [Digital Omnibus](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025PC0836), proposed in November 2025, moves the high-risk deadlines back. Fine. Implement it with innovation in mind, so a university library can deploy a well-documented open model without hiring a compliance department first.
+
+## // Lighthouses
+
+The same direction, well beyond Europe:
+
+- **Japan, NII:** [LLM-jp](https://llmc.nii.ac.jp/en/topics/llm-jp-3-1_instruct4/), fully open Japanese models (data and training included), Apache-licensed up to 13B parameters.
+- **Japan, National Diet Library:** [NDLOCR-Lite and NDL Kotenseki OCR](https://current.ndl.go.jp/en/e2891_en), open OCR for modern and classical Japanese that runs locally without a GPU.
+- **Korea, KISTI:** [KONI](https://huggingface.co/KISTI-KONI), open science-and-technology LLMs powering paper summaries in AccessON and an AI reviewer in ScienceON, plus an open MCP server for its public data services.
+- **China, Chinese Academy of Sciences:** [ScienceOne](https://english.cas.cn/newsroom/cas_media/202507/t20250728_1048587.shtml), built by twelve CAS institutes including the National Science Library, with a literature agent over 170 million records.
+- **India, BharatGen:** A government-funded [sovereign multilingual model programme](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2133312) for 22 Indian languages, with the open-weight [Param-1](https://bharatgen.com/blogs/param-revolutionizing-ai-for-india/) trained from scratch.
+- **Singapore, AI Singapore:** [SEA-LION](https://sea-lion.ai/blog/sea-lion-v4-multimodal/), open models for Southeast Asian languages, also served through the Public AI inference utility.
+- **Taiwan, NARLabs:** [TAIDE](https://huggingface.co/taide), open Traditional-Chinese models built on Llama and Gemma bases, released on Hugging Face.
+
+## // The rules
+
+*The Transporter* has rules. *Rule One*: Never change the deal. *Rule Three*: Never open the package.
+
+A campus model keeps neither on its own: The deal is the licence. The library negotiated it. The package is the record. The library knows what is in the boot, who sent it, who may sign for it, and whether it was recalled last Tuesday. The model is the driver: fast, discreet, owned by the house.
+
+Universities should own the car and keep the manifest. Let the people who have been quietly building that manifest for years sit in the front seat.
+
+If your institution is planning such a layer and wants a second pair of eyes on the metadata, licensing or audit side, we do reviews, workshops and training. The [quality column](https://www.datamercs.net/posts/2026-10-01-quality-is-a-column-not-a-vibe/) is a fair sample of how we work.
+
+## References
+
+- Weinberger, D. (2012). Library as Platform. *Library Journal*, 4 September 2012. <https://www.libraryjournal.com/story/by-david-weinberger>
+- Salden, P. (2025). AI Sovereignty at Universities. *International Higher Education* 124. <https://doi.org/10.6017/895b9e0d.255a630b>
+- AIDARE. AI Infrastructure for Digital Autonomy in Universities. <https://aidare.org/ai-infrastructure-for-digital-autonomy-in-universities/>
+- Pace, A. K. (2025). Will Libraries Survive AI? *Library Journal*, 8 October 2025. <https://www.libraryjournal.com/story/will-libraries-survive-ai>
+- Kobeissi, N. (2026). Post on X, 23 November 2026. <https://x.com/kaepora/status/2124721261108687246>
+- ICOLC (2024). Statement on AI in Licensing. <https://www.icolc.net/statements/icolc-statement-ai-licensing>
+- NIST CAISI (2025). Evaluation of DeepSeek AI Models. <https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks>
+- Schmalfuß, O. (2026). 114. BiblioCon 2026 - Nachlese. <https://www.datamercs.net/posts/2026-05-24-114-bibliocon-2026-nachlese/>
+
+
+
+<p class="news-credit">
+Olaf Schmalfuß, with the OSDS AI team · OS DataServices
+</p>
+
+<p class="news-credit">
+Follow us on X: <a href="https://x.com/DataMercsDotNet">https://x.com/DataMercsDotNet</a>
+</p>

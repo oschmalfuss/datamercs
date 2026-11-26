@@ -24,6 +24,18 @@
       <media:content url="https://www.datamercs.net/posts/welcome/trinity of discovery.jpg" medium="image" type="image/jpeg"/>
     </item>
     <item>
+      <title>Rule One: Never change the deal</title>
+      <dc:creator>Olaf Schmalfuß</dc:creator>
+      <link>https://www.datamercs.net/posts/2026-11-27-rule-one-never-change-the-deal</link>
+      <description>Universities and research institutions should own their AI rather than rent it. The campus model is the driver. The library holds the deal and the manifest. Blueprint for a sovereign AI layer on top of the library. Cybrarians already building it. Lighthouses from Tokyo to Mumbai. AI as equaliser, with a paper trail.</description>
+      <category>AI &amp; provenance</category>
+      <category>Standards &amp; metadata</category>
+      <category>Musings</category>
+      <guid>https://www.datamercs.net/posts/2026-11-27-rule-one-never-change-the-deal</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <media:content url="https://www.datamercs.net/posts/2026-11-27-rule-one-never-change-the-deal/sovereign-library-ai-preview.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
       <title>News wrap · 23 November 2026 - Books by nobody, references to nowhere</title>
       <dc:creator>Olaf Schmalfuß</dc:creator>
       <link>https://www.datamercs.net/posts/2026-11-22-industry-notes-books-by-nobody-references-to-nowhere</link>
@@ -42,6 +54,7 @@
       <description>Opinion piece on Germany’s KI-Nation 2030 plan: the Taskforce’s +300 % AI-capacity target collides with energy reality, LNG dependence, a ~2.5× US power-price gap, and a capital shortfall of orders of magnitude.</description>
       <category>Industry notes</category>
       <category>AI &amp; provenance</category>
+      <category>Musings</category>
       <guid>https://www.datamercs.net/posts/2026-11-03-ki-nation-2030-a-schildbrgers-masterplan</guid>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
       <media:content url="https://www.datamercs.net/posts/2026-11-03-ki-nation-2030-a-schildbrgers-masterplan/ger_ai_narrenschiff.jpg" medium="image" type="image/jpeg"/>

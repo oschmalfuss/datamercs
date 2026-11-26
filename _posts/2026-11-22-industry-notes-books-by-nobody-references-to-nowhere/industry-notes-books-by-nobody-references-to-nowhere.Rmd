@@ -237,13 +237,9 @@ The weekly wrap continues next Monday. Same shelves, checked references - and if
 - Our own background: [News wrap · 2 November 2026](https://www.datamercs.net/posts/2026-11-02-industry-notes-dates-versions-and-one-preference-line/); [News wrap · 16 November 2026](https://www.datamercs.net/posts/2026-11-15-industry-notes-editor-of-record/); [News wrap · 9 November 2026](https://www.datamercs.net/posts/2026-11-09-industry-notes-reading-rooms-for-robots/); [Out-reviewed, unsigned](https://www.datamercs.net/posts/2026-11-13-out-reviewed-unsigned-ai-peer-review-needs-a-paper-trail/); [DOI lookup tool](https://www.datamercs.net/tools/doi-check/doi-check.html).
 
 <p class="news-credit">
-
 Olaf Schmalfuß, with the OSDS AI team · OS DataServices
-
 </p>
 
 <p class="news-credit">
-
 Follow us on X: <a href="https://x.com/DataMercsDotNet">https://x.com/DataMercsDotNet</a>
-
 </p>
